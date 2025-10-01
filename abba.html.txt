@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>ABBA Construção Civil</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4; }
+    header { background-color: #2c3e50; color: white; padding: 30px; text-align: center; }
+    nav { background-color: #34495e; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 20px; }
+    footer { background-color: #2c3e50; color: white; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ABBA Construção Civil</h1>
+    <p>Excelência em obras residenciais, comerciais e industriais</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre a ABBA</h2>
+    <p>Somos uma empresa especializada em construção civil com mais de 10 anos de experiência no mercado. Atuamos em Bonito-MS e região, oferecendo soluções completas em obras e reformas.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <ul>
+      <li>Construção de casas e edifícios</li>
+      <li>Reformas e ampliações</li>
+      <li>Projetos arquitetônicos e estruturais</li>
+      <li>Gerenciamento de obras</li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>📞 Telefone: (67) 99999-9999<br>
+       📧 Email: contato@abbaconstrucao.com.br<br>
+       📍 Endereço: Rua das Obras, 123 - Bonito, MS</p>
+  </section>
+
+  <footer>
+    &copy; 2025 ABBA Construção Civil. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
